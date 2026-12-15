@@ -1,6 +1,0 @@
-<resources>
-    <string name="app_name">TimeFlow</string>
-    <string name="backup_saved">Backup file saved</string>
-    <string name="backup_save_failed">Could not save backup file</string>
-    <string name="webview_title">TimeFlow</string>
-</resources>

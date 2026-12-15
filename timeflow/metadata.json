@@ -1,6 +1,0 @@
-{
-  "name": "TimeFlow",
-  "description": "Gamified offline daily planner, focus battle timer, habit tracker, and virtual garden.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
