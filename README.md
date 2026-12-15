@@ -1,4 +1,4 @@
 # TIMEFLOW
 TIMEFLOW by KLM
 
-apk fayli joylashuvi: timeflow/releases/TimeFlow (1)
+apk fayli joylashuvi: timeflow/releases/TimeFlow
